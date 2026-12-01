@@ -21,6 +21,7 @@
   <link rel="canonical" href="https://a1transmissionautos.com/ko-transmission-repair-winnetka">
   <link rel="alternate" hreflang="ko" href="https://a1transmissionautos.com/ko-transmission-repair-winnetka">
   <link rel="alternate" hreflang="en" href="https://a1transmissionautos.com/transmission-repair-winnetka">
+  <link rel="alternate" hreflang="es" href="https://a1transmissionautos.com/es-transmission-repair-winnetka">
   <link rel="alternate" hreflang="x-default" href="https://a1transmissionautos.com/transmission-repair-winnetka">
   <meta name="robots" content="index, follow">
   <meta name="geo.region" content="US-CA">
@@ -66,26 +67,69 @@
         "inLanguage": "ko",
         "url": "https://a1transmissionautos.com/ko-transmission-repair-winnetka",
         "description": "1995년 4월 개업한 위네카(Winnetka) A1 Transmission. 노스리지, 그라나다힐스, 포터랜치, 카노가파크, 우드랜드힐스 등 샌퍼난도 밸리 전 지역 한인 고객을 위한 자동·수동 트랜스미션 수리, 리빌드, CVT 교체 전문. 탈거·분해가 필요하지 않은 초기 진단은 무료이며 부품 및 공임 1년/12,000마일 워런티 제공 (CA BAR #ARD 194825).",
-        "provider": {"@id": "https://a1transmissionautos.com/#business"},
+        "provider": {
+          "@type": "AutoRepair",
+          "@id": "https://a1transmissionautos.com/#business"
+        },
         "areaServed": [
-          {"@type": "City", "name": "Winnetka"},
-          {"@type": "City", "name": "Northridge"},
-          {"@type": "City", "name": "Granada Hills"},
-          {"@type": "City", "name": "Porter Ranch"},
-          {"@type": "City", "name": "Canoga Park"},
-          {"@type": "City", "name": "Woodland Hills"},
-          {"@type": "City", "name": "Chatsworth"},
-          {"@type": "City", "name": "Reseda"},
-          {"@type": "City", "name": "Tarzana"},
-          {"@type": "AdministrativeArea", "name": "San Fernando Valley"}
+          {
+            "@type": "City",
+            "name": "Winnetka"
+          },
+          {
+            "@type": "City",
+            "name": "Northridge"
+          },
+          {
+            "@type": "City",
+            "name": "Granada Hills"
+          },
+          {
+            "@type": "City",
+            "name": "Porter Ranch"
+          },
+          {
+            "@type": "City",
+            "name": "Canoga Park"
+          },
+          {
+            "@type": "City",
+            "name": "Woodland Hills"
+          },
+          {
+            "@type": "City",
+            "name": "Chatsworth"
+          },
+          {
+            "@type": "City",
+            "name": "Reseda"
+          },
+          {
+            "@type": "City",
+            "name": "Tarzana"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "San Fernando Valley"
+          }
         ]
       },
       {
         "@type": "BreadcrumbList",
         "@id": "https://a1transmissionautos.com/ko-transmission-repair-winnetka#breadcrumb",
         "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://a1transmissionautos.com/"},
-          {"@type": "ListItem", "position": 2, "name": "밸리 한인 트랜스미션 수리", "item": "https://a1transmissionautos.com/ko-transmission-repair-winnetka"}
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://a1transmissionautos.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "밸리 한인 트랜스미션 수리",
+            "item": "https://a1transmissionautos.com/ko-transmission-repair-winnetka"
+          }
         ]
       }
     ]
@@ -126,37 +170,47 @@
   </script>
 </head>
 <body>
-  <header id="header" class="header-fixed">
+  <a href="#main" class="skip-link">본문 바로가기</a>
+  <header id="header" class="header-fixed" data-fixed="true">
     <nav class="navbar navbar-expand-lg">
       <div class="container">
-        <a class="navbar-brand" href="/"><img src="img/logo.png" alt="A1 Transmission" width="518" height="52" class="logo-img"></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+        <a class="navbar-brand" href="/">
+          <img class="logo-img" src="img/logo.png" alt="A1 Transmission" width="269" height="27" decoding="async">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="/transmission-repair-winnetka">English</a></li>
+            <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
             <li class="nav-item dropdown">
               <a class="nav-link" href="/#services">Services</a>
-              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show services"></button>
-              <ul class="dropdown-menu">
+              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show services" aria-expanded="false"></button>
+              <ul class="dropdown-menu dropdown-menu-services">
+                <li class="dropdown-header">Core Services</li>
                 <li><a class="dropdown-item" href="/transmission-repair-winnetka">Transmission repair &amp; rebuild</a></li>
-                <li><a class="dropdown-item" href="/cvt-transmission-replacement-winnetka">CVT transmission replacement</a></li>
+                <li><a class="dropdown-item" href="/free-transmission-diagnosis">Free transmission diagnosis</a></li>
+                <li><a class="dropdown-item" href="/transmission-flush-winnetka">Transmission fluid flush</a></li>
+                <li><a class="dropdown-item" href="/clutch-repair-winnetka">Clutch repair</a></li>
+                <li><a class="dropdown-item" href="/brake-repair-winnetka">Brake repair</a></li>
+                <li><a class="dropdown-item" href="/differential-repair-winnetka">Differential repair</a></li>
+                <li><a class="dropdown-item" href="/transfer-case-winnetka">Transfer case &amp; 4x4</a></li>
+                <li class="dropdown-divider"></li>
+                <li class="dropdown-header">CVT &amp; Make Specialists</li>
+                <li><a class="dropdown-item" href="/cvt-transmission-replacement-winnetka">CVT replacement</a></li>
                 <li><a class="dropdown-item" href="/nissan-cvt-transmission-replacement-winnetka">Nissan CVT replacement</a></li>
+                <li><a class="dropdown-item" href="/subaru-cvt-transmission-repair-winnetka">Subaru CVT repair</a></li>
+                <li><a class="dropdown-item" href="/hyundai-kia-transmission-repair-winnetka">Hyundai &amp; Kia transmissions</a></li>
                 <li><a class="dropdown-item" href="/honda-acura-transmission-repair-winnetka">Honda &amp; Acura transmissions</a></li>
                 <li><a class="dropdown-item" href="/toyota-lexus-transmission-repair-winnetka">Toyota &amp; Lexus transmissions</a></li>
                 <li><a class="dropdown-item" href="/european-transmission-repair-winnetka">European transmissions</a></li>
                 <li><a class="dropdown-item" href="/truck-transmission-repair-winnetka">Truck &amp; 4x4 transmissions</a></li>
-                <li><a class="dropdown-item" href="/transmission-flush-winnetka">Transmission flush</a></li>
-                <li><a class="dropdown-item" href="/clutch-repair-winnetka">Clutch repair</a></li>
-                <li><a class="dropdown-item" href="/brake-repair-winnetka">Brake repair</a></li>
-                <li><a class="dropdown-item" href="/differential-repair-winnetka">Differential repair</a></li>
-                <li><a class="dropdown-item" href="/transfer-case-winnetka">Transfer case repair</a></li>
-                <li><a class="dropdown-item" href="/free-transmission-diagnosis">Free transmission diagnosis</a></li>
               </ul>
             </li>
             <li class="nav-item dropdown">
-              <span class="nav-link">Guides</span>
-              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show guides"></button>
+              <span class="nav-link active" tabindex="0">Guides</span>
+              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show guides" aria-expanded="false"></button>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/transmission-warning-signs">Transmission warning signs</a></li>
                 <li><a class="dropdown-item" href="/transmission-rebuild-vs-replace">Rebuild vs. replace guide</a></li>
@@ -164,10 +218,16 @@
                 <li><a class="dropdown-item" href="/torque-converter-shudder-repair-winnetka">Torque converter shudder</a></li>
                 <li><a class="dropdown-item" href="/faq-transmission-problems">Transmission problems FAQ</a></li>
                 <li><a class="dropdown-item" href="/getting-to-a1-transmission">Directions &amp; nearby areas</a></li>
+                <li class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="/es-transmission-repair-winnetka" hreflang="es">Español &mdash; Transmisiones</a></li>
+                <li><a class="dropdown-item active" aria-current="page" href="/ko-transmission-repair-winnetka" hreflang="ko">한국어 &mdash; 밸리 한인 안내</a></li>
               </ul>
             </li>
             <li class="nav-item"><a class="nav-link" href="/faq-transmission-problems">FAQ</a></li>
-            <li class="nav-item"><a class="nav-link" href="/#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="#quote-form">Contact</a></li>
+            <li class="nav-item d-none d-lg-flex align-items-center">
+              <a class="header-call-btn" href="tel:+18188825135"><i class="fas fa-phone"></i> (818) 882-5135</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -197,7 +257,7 @@
           <div class="col-lg-8">
             <div class="aeo-answer-box">
               <span class="aeo-label">한눈에 보기</span>
-              <p><strong>샌퍼난도 밸리(위네카·노스리지·그라나다힐스·포터랜치)에서 정직한 한인 트랜스미션 정비소를 찾으시나요?</strong> A1 Transmission(20146 Saticoy St B1, Winnetka, CA 91306 / CA BAR #ARD 194825)은 1995년부터 30년 이상 자동·수동 트랜스미션 수리, 리빌드, CVT 교체, 오일 풀 플러시, 클러치, 브레이크, 디퍼렌셜, 4x4 트랜스퍼 케이스를 전문으로 합니다.</p>
+              <p><strong>샌퍼난도 밸리(위네카·노스리지·그라나다힐스·포터랜치)에서 정직한 밸리 한인 카센터·트랜스미션 전문 정비소를 찾으시나요?</strong> A1 Transmission(20146 Saticoy St B1, Winnetka, CA 91306 / CA BAR #ARD 194825)은 1995년부터 30년 이상 현대·기아 트랜스미션(DCT·IVT·자동)을 비롯해 자동·수동 트랜스미션 수리, 리빌드, CVT 교체, 오일 풀 플러시, 클러치, 브레이크, 디퍼렌셜, 4x4 트랜스퍼 케이스를 전문으로 합니다.</p>
             </div>
 
             <h2>주요 정비 서비스</h2>
@@ -239,7 +299,7 @@
               <li><i class="fas fa-check-circle"></i> <span><strong>무료 초기 진단 (분해 제외):</strong> 트랜스미션을 탈거해 분해해야 하는 경우를 제외한 초기 진단은 무료로 진행됩니다.</span></li>
               <li><i class="fas fa-check-circle"></i> <span><strong>작업 전 서면 견적서:</strong> 차량 상태와 진단 결과에 따라 정확한 서면 설명 및 서면 견적서를 먼저 안내해 드리며, 캘리포니아 BAR 규정에 따라 인보이스에 신품/리빌드/중고 부품 여부를 투명하게 기재합니다.</span></li>
               <li><i class="fas fa-check-circle"></i> <span><strong>1년 / 12,000마일 워런티:</strong> 부품 및 공임 모두 1년 또는 12,000마일(선도래 기준) 보증을 제공합니다.</span></li>
-              <li><i class="fas fa-check-circle"></i> <span><strong>전 차종 취급:</strong> 현대·기아, 혼다·아큐라, 도요타·렉서스, 닛산, 포드·쉐보레·트럭, 벤츠·BMW·포르쉐·아우디 등 거의 모든 국산·일본·유럽 차량을 정비합니다.</span></li>
+              <li><i class="fas fa-check-circle"></i> <span><strong>전 차종 취급 (현대·기아 트랜스미션 포함):</strong> <a href="/hyundai-kia-transmission-repair-winnetka">현대·기아 트랜스미션</a>(쏘나타·엘란트라·싼타페·투싼·K5·쏘렌토 DCT/IVT), 혼다·아큐라, 도요타·렉서스, 닛산·스바루 CVT, 포드·쉐보레·트럭, 벤츠·BMW·포르쉐·아우디 등 거의 모든 국산·일본·유럽 차량을 정비하는 믿을 수 있는 밸리 한인 카센터입니다.</span></li>
             </ul>
 
             <h2>자주 묻는 질문 (FAQ)</h2>
@@ -264,6 +324,24 @@
               <p>변속 이상, 경고등, 오일 누유가 걱정되시나요? 편하게 전화 또는 문자 주세요.</p>
               <a href="tel:+18188825135" class="sidebar-call-btn"><i class="fas fa-phone"></i> (818) 882-5135</a>
               <a href="sms:+18188825135" class="sidebar-text-btn"><i class="fas fa-sms"></i> 문자 보내기</a>
+              <div id="quote-form" class="service-quote-card">
+                <h3>무료 초기 진단 요청</h3>
+                <p class="service-quote-sub">차량 정보와 증상을 남겨주시면 빠르게 연락드립니다. (분해 제외 무료 진단)</p>
+                <form name="diagnosis-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-sending-text="전송 중..." data-success-msg="문의가 접수되었습니다. 곧 연락드리겠습니다. 급하신 경우 (818) 882-5135로 전화/문자 주세요." data-error-msg="전송 중 오류가 발생했습니다. (818) 882-5135로 직접 전화 또는 문자 주세요.">
+                  <input type="hidden" name="form-name" value="diagnosis-request">
+                  <p class="visually-hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
+                  <label for="sq-name" class="form-label">성함 *</label>
+                  <input type="text" class="form-control" id="sq-name" name="name" required autocomplete="name" placeholder="이름 입력">
+                  <label for="sq-phone" class="form-label">전화번호 (전화/문자) *</label>
+                  <input type="tel" class="form-control" id="sq-phone" name="phone" required autocomplete="tel" placeholder="(818) 555-1234">
+                  <label for="sq-vehicle" class="form-label">연식 / 제조사 / 모델 *</label>
+                  <input type="text" class="form-control" id="sq-vehicle" name="vehicle" required placeholder="예: 2018 현대 쏘나타">
+                  <label for="sq-notes" class="form-label">증상 또는 문의 내용</label>
+                  <input type="text" class="form-control" id="sq-notes" name="notes" placeholder="경고등, 변속 충격, 슬립, 누유 등">
+                  <button type="submit" class="quote-form-submit">무료 진단 요청하기</button>
+                  <div class="quote-form-status" role="status" aria-live="polite"></div>
+                </form>
+              </div>
               <hr>
               <h3>매장 위치 및 영업시간</h3>
               <p><strong>A1 Transmission</strong><br>20146 Saticoy Street B1<br>Winnetka, CA 91306<br><em>(위네카 단독 매장 1곳 운영)</em></p>
@@ -288,13 +366,17 @@
   <footer id="footer">
     <div class="container">
       <div class="footer-content">
-        <div class="footer-logo"><img src="img/logo.png" alt="A1 Transmission" width="498" height="50"></div>
+        <div class="footer-logo">
+          <img class="logo-img" src="img/logo.png" alt="A1 Transmission" width="269" height="27" loading="lazy" decoding="async">
+        </div>
         <p class="footer-tagline">"The job done right with YOU in mind"</p>
         <div class="footer-links">
           <a href="/">Home</a>
           <a href="/transmission-repair-winnetka">Transmission Repair</a>
           <a href="/cvt-transmission-replacement-winnetka">CVT Replacement</a>
           <a href="/nissan-cvt-transmission-replacement-winnetka">Nissan CVT</a>
+          <a href="/subaru-cvt-transmission-repair-winnetka">Subaru CVT</a>
+          <a href="/hyundai-kia-transmission-repair-winnetka">Hyundai &amp; Kia</a>
           <a href="/honda-acura-transmission-repair-winnetka">Honda &amp; Acura</a>
           <a href="/toyota-lexus-transmission-repair-winnetka">Toyota &amp; Lexus</a>
           <a href="/european-transmission-repair-winnetka">European</a>
@@ -306,22 +388,27 @@
           <a href="/faq-transmission-problems">FAQ</a>
           <a href="/getting-to-a1-transmission">Getting here</a>
           <a href="/free-transmission-diagnosis">Free diagnosis</a>
+          <a href="/es-transmission-repair-winnetka" hreflang="es">Español</a>
           <a href="/ko-transmission-repair-winnetka" hreflang="ko">한국어 안내</a>
         </div>
         <div class="footer-contact">
-          <span>
-            <a href="tel:+18188825135" aria-label="Call A1 Transmission at (818) 882-5135"><i class="fas fa-phone"></i></a>
-            <a href="sms:+18188825135" title="Send a text" aria-label="Text A1 Transmission at (818) 882-5135"><i class="fas fa-sms"></i></a>
-            (818) 882-5135
-          </span>
-          <span><i class="fas fa-envelope"></i> service@a1transmissionautos.com</span>
+          <span><a href="tel:+18188825135"><i class="fas fa-phone"></i> (818) 882-5135</a></span>
+          <span><a href="sms:+18188825135"><i class="fas fa-sms"></i> Text (818) 882-5135</a></span>
+          <span><a href="mailto:service@a1transmissionautos.com"><i class="fas fa-envelope"></i> service@a1transmissionautos.com</a></span>
         </div>
       </div>
-      <div class="footer-bottom"><p>&copy; <span id="year"></span> A1 Transmission. All Rights Reserved. &bull; CA BAR License #ARD 194825</p></div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> A1 Transmission. All Rights Reserved. &bull; CA BAR License #ARD 194825</p>
+      </div>
     </div>
   </footer>
-  <div class="mobile-call-bar d-lg-none"><a href="tel:+18188825135" class="mobile-call-link"><i class="fas fa-phone"></i><span>전화 연결: (818) 882-5135</span></a></div>
+  <div class="mobile-call-bar d-lg-none">
+    <a href="tel:+18188825135" class="mobile-call-btn"><i class="fas fa-phone"></i><span>전화</span></a>
+    <a href="sms:+18188825135" class="mobile-text-btn"><i class="fas fa-sms"></i><span>문자</span></a>
+    <a href="#quote-form" class="mobile-quote-btn"><i class="fas fa-check-circle"></i><span>무료 진단</span></a>
+  </div>
   <a href="#" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>

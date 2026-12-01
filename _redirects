@@ -1,3 +1,6 @@
+# Force apex domain (www -> non-www)
+https://www.a1transmissionautos.com/* https://a1transmissionautos.com/:splat 301!
+
 # 301 each *.html URL to its clean canonical: apex host, no extension, no trailing slash.
 # index.html is the exception — its clean URL is /, not /index.
 # The trailing ! forces the redirect even though the HTML file exists.
@@ -28,3 +31,6 @@
 /nissan-cvt-transmission-replacement-winnetka.html /nissan-cvt-transmission-replacement-winnetka 301!
 /european-transmission-repair-winnetka.html /european-transmission-repair-winnetka 301!
 /ko-transmission-repair-winnetka.html /ko-transmission-repair-winnetka 301!
+/hyundai-kia-transmission-repair-winnetka.html /hyundai-kia-transmission-repair-winnetka 301!
+/subaru-cvt-transmission-repair-winnetka.html /subaru-cvt-transmission-repair-winnetka 301!
+/es-transmission-repair-winnetka.html /es-transmission-repair-winnetka 301!

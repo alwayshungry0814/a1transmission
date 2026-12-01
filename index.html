@@ -48,7 +48,6 @@
   <link rel="preload" as="image" href="img/main2.webp" type="image/webp" media="(min-width: 992px)" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2">
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome 6 -->
@@ -103,10 +102,20 @@
           "name": "Young",
           "jobTitle": "Lead Technician & Shop Owner"
         },
+        "availableLanguage": ["English", "Korean", "Spanish"],
         "knowsAbout": [
           "Automatic transmission rebuild and repair",
           "Manual transmission repair",
           "CVT transmission replacement",
+          "Nissan CVT replacement",
+          "Subaru Lineartronic CVT repair and replacement",
+          "Hyundai and Kia DCT, IVT, and automatic transmission repair",
+          "Ford 10R80 and 6R80 truck transmission rebuild",
+          "GM 6L80 and 8L90 transmission repair",
+          "Honda and Acura transmission repair",
+          "Toyota and Lexus transmission repair",
+          "European Mercedes, BMW, Porsche, and Audi transmission repair",
+          "Torque converter shudder repair",
           "Transmission fluid flush",
           "Clutch service and replacement",
           "Differential and drive shaft repair",
@@ -161,19 +170,14 @@
           "https://mechanicrank.com/m/a1-transmission/"
         ],
         "priceRange": "$$",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.1",
-          "reviewCount": "30",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Auto Repair Services",
           "itemListElement": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Transmission Rebuild & Repair", "url": "https://a1transmissionautos.com/transmission-repair-winnetka"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CVT Transmission Replacement", "url": "https://a1transmissionautos.com/cvt-transmission-replacement-winnetka"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hyundai & Kia Transmission Repair", "url": "https://a1transmissionautos.com/hyundai-kia-transmission-repair-winnetka"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Subaru Lineartronic CVT Repair", "url": "https://a1transmissionautos.com/subaru-cvt-transmission-repair-winnetka"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Transmission Flush Service", "url": "https://a1transmissionautos.com/transmission-flush-winnetka"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Clutch Repair", "url": "https://a1transmissionautos.com/clutch-repair-winnetka"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brake Repair Service", "url": "https://a1transmissionautos.com/brake-repair-winnetka"}},
@@ -181,33 +185,7 @@
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Transfer Case 4x4 Service", "url": "https://a1transmissionautos.com/transfer-case-winnetka"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Free Transmission Diagnosis", "url": "https://a1transmissionautos.com/free-transmission-diagnosis"}}
           ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "William K."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "A1 Transmission was able to take care of my parents' 08 Mercedes E350 for less than half what the dealer would charge. In and out in an hour. These guys really know transmissions."
-          },
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "Robert G."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "I took my truck to Mr. Young and he fixed it overnight. Excellent and fast service, not too expensive. Excellent customer service."
-          },
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "Jae H."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "This is my go-to auto shop for over a decade. Mr. Lee (Young) is honest, friendly, and very knowledgeable. I've had issues with my 370z and Porsche Cayenne — faultless repairs at an affordable price."
-          },
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "Kaylee L."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "I went to Young for my Honda Accord 2009 and Hyundai Sonata 2011. He's always been up front about diagnostic prices and transparent throughout the entire process."
-          }
-        ]
+        }
       },
       {
         "@type": "FAQPage",
@@ -253,45 +231,50 @@
 </head>
 
 <body>
-
-  <!--==========================
+  <a href="#main" class="skip-link">Skip to main content</a>
+<!--==========================
     Header / Navbar
   ============================-->
   <header id="header">
     <nav class="navbar navbar-expand-lg">
       <div class="container">
         <a class="navbar-brand" href="#hero">
-          <img src="img/logo.png" alt="A1 Transmission" width="518" height="52">
+          <img class="logo-img" src="img/logo.png" alt="A1 Transmission" width="269" height="27" decoding="async">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <i class="fas fa-bars"></i>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#hero">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
             <li class="nav-item dropdown">
               <a class="nav-link" href="#services">Services</a>
-              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show services"></button>
-              <ul class="dropdown-menu">
+              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show services" aria-expanded="false"></button>
+              <ul class="dropdown-menu dropdown-menu-services">
+                <li class="dropdown-header">Core Services</li>
                 <li><a class="dropdown-item" href="/transmission-repair-winnetka">Transmission repair &amp; rebuild</a></li>
-                <li><a class="dropdown-item" href="/cvt-transmission-replacement-winnetka">CVT transmission replacement</a></li>
+                <li><a class="dropdown-item" href="/free-transmission-diagnosis">Free transmission diagnosis</a></li>
+                <li><a class="dropdown-item" href="/transmission-flush-winnetka">Transmission fluid flush</a></li>
+                <li><a class="dropdown-item" href="/clutch-repair-winnetka">Clutch repair</a></li>
+                <li><a class="dropdown-item" href="/brake-repair-winnetka">Brake repair</a></li>
+                <li><a class="dropdown-item" href="/differential-repair-winnetka">Differential repair</a></li>
+                <li><a class="dropdown-item" href="/transfer-case-winnetka">Transfer case &amp; 4x4</a></li>
+                <li class="dropdown-divider"></li>
+                <li class="dropdown-header">CVT &amp; Make Specialists</li>
+                <li><a class="dropdown-item" href="/cvt-transmission-replacement-winnetka">CVT replacement</a></li>
                 <li><a class="dropdown-item" href="/nissan-cvt-transmission-replacement-winnetka">Nissan CVT replacement</a></li>
+                <li><a class="dropdown-item" href="/subaru-cvt-transmission-repair-winnetka">Subaru CVT repair</a></li>
+                <li><a class="dropdown-item" href="/hyundai-kia-transmission-repair-winnetka">Hyundai &amp; Kia transmissions</a></li>
                 <li><a class="dropdown-item" href="/honda-acura-transmission-repair-winnetka">Honda &amp; Acura transmissions</a></li>
                 <li><a class="dropdown-item" href="/toyota-lexus-transmission-repair-winnetka">Toyota &amp; Lexus transmissions</a></li>
                 <li><a class="dropdown-item" href="/european-transmission-repair-winnetka">European transmissions</a></li>
                 <li><a class="dropdown-item" href="/truck-transmission-repair-winnetka">Truck &amp; 4x4 transmissions</a></li>
-                <li><a class="dropdown-item" href="/transmission-flush-winnetka">Transmission flush</a></li>
-                <li><a class="dropdown-item" href="/clutch-repair-winnetka">Clutch repair</a></li>
-                <li><a class="dropdown-item" href="/brake-repair-winnetka">Brake repair</a></li>
-                <li><a class="dropdown-item" href="/differential-repair-winnetka">Differential repair</a></li>
-                <li><a class="dropdown-item" href="/transfer-case-winnetka">Transfer case repair</a></li>
-                <li><a class="dropdown-item" href="/free-transmission-diagnosis">Free transmission diagnosis</a></li>
               </ul>
             </li>
             <li class="nav-item dropdown">
-              <span class="nav-link">Guides</span>
-              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show guides"></button>
+              <span class="nav-link" tabindex="0">Guides</span>
+              <button class="nav-caret dropdown-toggle" type="button" aria-label="Show guides" aria-expanded="false"></button>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/transmission-warning-signs">Transmission warning signs</a></li>
                 <li><a class="dropdown-item" href="/transmission-rebuild-vs-replace">Rebuild vs. replace guide</a></li>
@@ -299,10 +282,16 @@
                 <li><a class="dropdown-item" href="/torque-converter-shudder-repair-winnetka">Torque converter shudder</a></li>
                 <li><a class="dropdown-item" href="/faq-transmission-problems">Transmission problems FAQ</a></li>
                 <li><a class="dropdown-item" href="/getting-to-a1-transmission">Directions &amp; nearby areas</a></li>
+                <li class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="/es-transmission-repair-winnetka" hreflang="es">Español &mdash; Transmisiones</a></li>
+                <li><a class="dropdown-item" href="/ko-transmission-repair-winnetka" hreflang="ko">한국어 &mdash; 밸리 한인 안내</a></li>
               </ul>
             </li>
             <li class="nav-item"><a class="nav-link" href="/faq-transmission-problems">FAQ</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item d-none d-lg-flex align-items-center">
+              <a class="header-call-btn" href="tel:+18188825135"><i class="fas fa-phone"></i> (818) 882-5135</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -318,9 +307,9 @@
       <div class="hero-overlay"></div>
       <div class="hero-container">
         <h1>Transmission Repair &amp; Rebuilds in Winnetka, CA</h1>
-        <p class="hero-location">20146 Saticoy Street B1, Winnetka, CA 91306 &bull; Serving the San Fernando Valley Since 1995</p>
+        <p class="hero-location">20146 Saticoy Street B1, Winnetka, CA 91306 &bull; Mon–Fri 8–6, Sat 8–12 &bull; Since 1995</p>
         <p class="hero-tagline">"The job done right with <strong>YOU</strong> in mind"</p>
-        <p class="hero-trust">Free Initial Diagnosis* &bull; Written Estimate Before Work Starts &bull; 1-Year / 12,000-Mile Warranty</p>
+        <p class="hero-trust">Free Initial Scan &amp; Inspection (unless teardown required) &bull; Written Estimate Before Work Starts &bull; 1-Year / 12,000-Mile Warranty</p>
         <div class="hero-actions">
           <a href="tel:+18188825135" class="btn-get-started">Call (818) 882-5135</a>
           <a href="#quote-form" class="btn-hero-secondary">Request Free Diagnosis</a>
@@ -340,17 +329,45 @@
         </div>
         <div class="row align-items-center g-5">
           <div class="col-lg-6">
-            <div class="about-img" role="img" aria-label="Automotive repair work at A1 Transmission in Winnetka, CA"></div>
+            <div class="about-trust-card">
+              <span class="about-trust-badge">Family-Owned Since April 1995</span>
+              <h3>Direct, Honest Transmission Care</h3>
+              <p>One Winnetka shop for 30+ years — you speak directly with owner &amp; lead technician Young from diagnosis through road test.</p>
+              <ul class="about-trust-list">
+                <li><i class="fas fa-check-circle"></i><span><strong>Minor Fix First Promise:</strong> We check sensors, solenoids, mounts, and fluid condition first before ever recommending a rebuild.</span></li>
+                <li><i class="fas fa-check-circle"></i><span><strong>Licensed &amp; Transparent:</strong> CA BAR License #ARD 194825 — written estimate and authorization before any work begins.</span></li>
+                <li><i class="fas fa-check-circle"></i><span><strong>1-Year / 12,000-Mile Warranty:</strong> Parts and labor coverage (whichever comes first), plus financing referral available.</span></li>
+              </ul>
+              <div class="about-trust-stats">
+                <div class="about-trust-stat">
+                  <strong>1995</strong>
+                  <span>Serving SFV 30+ Years</span>
+                </div>
+                <div class="about-trust-stat">
+                  <strong>ARD 194825</strong>
+                  <span>CA BAR Licensed Shop</span>
+                </div>
+              </div>
+            </div>
           </div>
           <div class="col-lg-6">
             <p class="about-intro">We work on almost all makes and models — domestic, Japanese, Korean, and European — and focus on clear answers before any repair begins:</p>
             <div class="feature-card">
               <div class="feature-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="feature-content">
+                <h3>Minor Fix First &amp; Free Initial Scan</h3>
+                <p>Not every warning light or rough shift needs a rebuild. We inspect sensors, solenoids, wiring, and fluid first. Diagnosis is free unless the transmission must be removed and opened. <a href="/free-transmission-diagnosis">See what the free diagnosis includes</a>.</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
                 <i class="fas fa-thumbs-up"></i>
               </div>
               <div class="feature-content">
-                <h3>Best in Class Services</h3>
-                <p>Led by Young with 30+ years of hands-on transmission and drivetrain experience to diagnose and fix your vehicle right the first time.</p>
+                <h3>30+ Years of Specialist Experience</h3>
+                <p>Led by Young since 1995 in Winnetka — servicing automatics, manuals, CVTs, DCTs, clutches, differentials, and 4x4 transfer cases. <a href="/transmission-repair-winnetka">Transmission repair and rebuild in Winnetka</a>.</p>
               </div>
             </div>
             <div class="feature-card">
@@ -358,17 +375,8 @@
                 <i class="fas fa-money-bill-wave"></i>
               </div>
               <div class="feature-content">
-                <h3>Best in Value</h3>
-                <p>Every repair is backed by a 1-year / 12,000-mile warranty on parts and labor (whichever comes first). <a href="/transmission-repair-winnetka">Transmission repair and rebuild in Winnetka</a>. Canoga Park drivers use the same Winnetka shop — <a href="/getting-to-a1-transmission">directions from Canoga Park and nearby neighborhoods</a>.</p>
-              </div>
-            </div>
-            <div class="feature-card">
-              <div class="feature-icon">
-                <i class="fas fa-search"></i>
-              </div>
-              <div class="feature-content">
-                <h3>Free Diagnosis</h3>
-                <p>Transmission diagnosis is free unless the transmission must be removed and opened. Afterward you receive a written explanation and estimate. <a href="/free-transmission-diagnosis">See what the free transmission diagnosis includes</a>.</p>
+                <h3>Written Estimate, Warranty &amp; Financing Referral</h3>
+                <p>Every repair includes a written estimate up front and a 1-year / 12,000-mile warranty on parts and labor (whichever comes first). No in-house financing, but a financing company referral is available. <a href="/getting-to-a1-transmission">Directions from Canoga Park &amp; nearby SFV areas</a>.</p>
               </div>
             </div>
           </div>
@@ -462,9 +470,9 @@
           </div>
         </div>
         <div class="text-center mt-5">
-          <p class="services-more">Vehicle guides: <a href="/cvt-transmission-replacement-winnetka">CVT Replacement</a> &bull; <a href="/nissan-cvt-transmission-replacement-winnetka">Nissan CVT</a> &bull; <a href="/honda-acura-transmission-repair-winnetka">Honda &amp; Acura</a> &bull; <a href="/toyota-lexus-transmission-repair-winnetka">Toyota &amp; Lexus</a> &bull; <a href="/european-transmission-repair-winnetka">European (Mercedes/BMW/Porsche)</a> &bull; <a href="/truck-transmission-repair-winnetka">Trucks &amp; 4x4s</a>.</p>
+          <p class="services-more">Vehicle guides: <a href="/cvt-transmission-replacement-winnetka">CVT Replacement</a> &bull; <a href="/nissan-cvt-transmission-replacement-winnetka">Nissan CVT</a> &bull; <a href="/subaru-cvt-transmission-repair-winnetka">Subaru CVT</a> &bull; <a href="/hyundai-kia-transmission-repair-winnetka">Hyundai &amp; Kia</a> &bull; <a href="/honda-acura-transmission-repair-winnetka">Honda &amp; Acura</a> &bull; <a href="/toyota-lexus-transmission-repair-winnetka">Toyota &amp; Lexus</a> &bull; <a href="/european-transmission-repair-winnetka">European (Mercedes/BMW/Porsche)</a> &bull; <a href="/truck-transmission-repair-winnetka">Trucks &amp; 4x4s</a>.</p>
           <p class="services-more mt-3">Diagnostic &amp; comparison guides: <a href="/transmission-rebuild-vs-replace">Rebuild vs. Replace</a> &bull; <a href="/transmission-flush-vs-drain-and-fill">Flush vs. Drain &amp; Fill</a> &bull; <a href="/torque-converter-shudder-repair-winnetka">Torque Converter Shudder</a> &bull; <a href="/transmission-warning-signs">Transmission Warning Signs</a>.</p>
-          <p class="services-more mt-3">Call for a <a href="/free-transmission-diagnosis">free transmission diagnosis</a> (free unless the transmission must be removed and opened).</p>
+          <p class="services-more mt-3">Call for a <a href="/free-transmission-diagnosis">free transmission diagnosis</a> (free unless the transmission must be removed and opened). Bilingual guides: <a href="/es-transmission-repair-winnetka" hreflang="es">Español (Reparación de Transmisiones)</a> &bull; <a href="/ko-transmission-repair-winnetka" hreflang="ko">한국어 (밸리 한인 트랜스미션)</a>.</p>
           <p class="services-more mt-3"><a href="/transmission-repair-winnetka">Transmission repair and rebuild in Winnetka</a> is done at 20146 Saticoy Street. Winnetka borders Canoga Park, and there is no second storefront. <a href="/getting-to-a1-transmission">Directions from Canoga Park and nearby neighborhoods</a>.</p>
         </div>
       </div>
@@ -490,7 +498,7 @@
               <div class="review-author">
                 <div class="review-avatar">W</div>
                 <div>
-                  <h4>William K.</h4>
+                  <h3>William K.</h3>
                   <span>San Francisco, CA</span>
                 </div>
               </div>
@@ -505,7 +513,7 @@
               <div class="review-author">
                 <div class="review-avatar">R</div>
                 <div>
-                  <h4>Robert G.</h4>
+                  <h3>Robert G.</h3>
                   <span>Los Angeles, CA</span>
                 </div>
               </div>
@@ -520,7 +528,7 @@
               <div class="review-author">
                 <div class="review-avatar">J</div>
                 <div>
-                  <h4>Jae H.</h4>
+                  <h3>Jae H.</h3>
                   <span>Google Review</span>
                 </div>
               </div>
@@ -535,12 +543,15 @@
               <div class="review-author">
                 <div class="review-avatar">K</div>
                 <div>
-                  <h4>Kaylee L.</h4>
+                  <h3>Kaylee L.</h3>
                   <span>Google Review</span>
                 </div>
               </div>
             </div>
           </div>
+        </div>
+        <div class="text-center mt-4">
+          <p class="mb-0">Read verified customer reviews on <a href="https://www.google.com/maps?cid=11650980247790917953" target="_blank" rel="noopener noreferrer">Google Maps</a> and <a href="https://www.yelp.com/biz/a1-transmission-winnetka-2" target="_blank" rel="noopener noreferrer">Yelp</a>.</p>
         </div>
       </div>
     </section>
@@ -597,17 +608,54 @@
           <div class="section-divider"></div>
           <p class="section-description">"You're just one call away from the best in class service"</p>
         </div>
-      </div>
 
-      <div class="map-container">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d28984.42487224644!2d-118.59094341911464!3d34.21267966335696!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xa1b098ce4aab9941!2sA1%20Transmission!5e0!3m2!1sen!2sus!4v1590011730728!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps location of A1 Transmission"></iframe>
-      </div>
-      <div class="container">
-        <p class="text-center mt-3 mb-0"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=A1+Transmission+20146+Saticoy+St+B1+Winnetka+CA+91306"><i class="fas fa-location-dot"></i> Get directions</a></p>
-      </div>
+        <!-- Netlify Free Diagnosis / Quote Request Form (Above Map for fast conversion) -->
+        <div id="quote-form" class="quote-form-card mt-0 mb-5">
+          <h3>Request a Free Transmission Diagnosis or Estimate</h3>
+          <p class="quote-form-sub">Tell us your vehicle and what you're experiencing. Diagnosis is free unless the transmission must be removed and opened. For fastest response during shop hours, call or text <a href="tel:+18188825135">(818) 882-5135</a>.</p>
+          <form id="diagnosis-quote-form" name="diagnosis-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="diagnosis-request">
+            <p class="visually-hidden">
+              <label>Don't fill this out if you're human: <input name="bot-field"></label>
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="qf-name" class="form-label">Your Name *</label>
+                <input type="text" class="form-control" id="qf-name" name="name" required autocomplete="name" placeholder="First and last name">
+              </div>
+              <div class="col-md-6">
+                <label for="qf-phone" class="form-label">Phone Number (Call or Text) *</label>
+                <input type="tel" class="form-control" id="qf-phone" name="phone" required autocomplete="tel" placeholder="(818) 555-1234">
+              </div>
+              <div class="col-md-6">
+                <label for="qf-vehicle" class="form-label">Year, Make &amp; Model *</label>
+                <input type="text" class="form-control" id="qf-vehicle" name="vehicle" required placeholder="e.g., 2016 Honda Accord">
+              </div>
+              <div class="col-md-6">
+                <label for="qf-contact-pref" class="form-label">Preferred Contact Method</label>
+                <select class="form-select" id="qf-contact-pref" name="contact_preference">
+                  <option value="Text message">Text message</option>
+                  <option value="Phone call">Phone call</option>
+                  <option value="Email">Email</option>
+                </select>
+              </div>
+              <div class="col-md-6 d-none" id="qf-email-group">
+                <label for="qf-email" class="form-label">Email Address *</label>
+                <input type="email" class="form-control" id="qf-email" name="email" autocomplete="email" placeholder="you@example.com">
+              </div>
+              <div class="col-12">
+                <label for="qf-notes" class="form-label">Symptom or Service Needed (Optional)</label>
+                <textarea class="form-control" id="qf-notes" name="notes" rows="3" placeholder="e.g., slipping gears, check engine light, CVT shudder, fluid flush, or leak"></textarea>
+              </div>
+              <div class="col-12 mt-3">
+                <button type="submit" class="quote-form-submit">Request Free Diagnosis</button>
+                <div id="quote-form-status" class="quote-form-status" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </form>
+        </div>
 
-      <div class="container mt-5">
-        <div class="row justify-content-center g-4">
+        <div class="row justify-content-center g-4 mb-5">
           <div class="col-lg-3 col-md-6">
             <div class="contact-card">
               <div class="contact-icon">
@@ -649,65 +697,13 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- Netlify Free Diagnosis / Quote Request Form -->
-        <div id="quote-form" class="quote-form-card">
-          <h3>Request a Free Transmission Diagnosis or Estimate</h3>
-          <p class="quote-form-sub">Tell us your vehicle and what you're experiencing. Diagnosis is free unless the transmission must be removed and opened. For fastest response during shop hours, call or text <a href="tel:+18188825135">(818) 882-5135</a>.</p>
-          <form id="diagnosis-quote-form" name="diagnosis-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="diagnosis-request">
-            <p class="visually-hidden">
-              <label>Don't fill this out if you're human: <input name="bot-field"></label>
-            </p>
-            <div class="row g-3">
-              <div class="col-md-6">
-                <label for="qf-name" class="form-label">Your Name *</label>
-                <input type="text" class="form-control" id="qf-name" name="name" required autocomplete="name" placeholder="First and last name">
-              </div>
-              <div class="col-md-6">
-                <label for="qf-phone" class="form-label">Phone Number (Call or Text) *</label>
-                <input type="tel" class="form-control" id="qf-phone" name="phone" required autocomplete="tel" placeholder="(818) 555-1234">
-              </div>
-              <div class="col-md-6">
-                <label for="qf-vehicle" class="form-label">Year, Make &amp; Model *</label>
-                <input type="text" class="form-control" id="qf-vehicle" name="vehicle" required placeholder="e.g., 2016 Honda Accord">
-              </div>
-              <div class="col-md-6">
-                <label for="qf-service" class="form-label">Service or Symptom</label>
-                <select class="form-select" id="qf-service" name="service">
-                  <option value="Free transmission diagnosis">Free transmission diagnosis</option>
-                  <option value="Slipping / not shifting / hard shift">Slipping / not shifting / hard shift</option>
-                  <option value="CVT transmission issue">CVT transmission issue</option>
-                  <option value="Transmission fluid flush">Transmission fluid flush</option>
-                  <option value="Clutch repair or replacement">Clutch repair or replacement</option>
-                  <option value="Differential or transfer case">Differential or transfer case</option>
-                  <option value="Brake repair">Brake repair</option>
-                  <option value="Other">Other</option>
-                </select>
-              </div>
-              <div class="col-md-6">
-                <label for="qf-contact-pref" class="form-label">Preferred Contact Method</label>
-                <select class="form-select" id="qf-contact-pref" name="contact_preference">
-                  <option value="Text message">Text message</option>
-                  <option value="Phone call">Phone call</option>
-                  <option value="Email">Email</option>
-                </select>
-              </div>
-              <div class="col-md-6">
-                <label for="qf-email" class="form-label">Email (Optional)</label>
-                <input type="email" class="form-control" id="qf-email" name="email" autocomplete="email" placeholder="you@example.com">
-              </div>
-              <div class="col-12">
-                <label for="qf-notes" class="form-label">What is the car doing? (Optional)</label>
-                <textarea class="form-control" id="qf-notes" name="notes" rows="3" placeholder="Any warning lights, fluid leaks, noises, or when the issue happens"></textarea>
-              </div>
-              <div class="col-12 mt-3">
-                <button type="submit" class="quote-form-submit">Request Free Diagnosis</button>
-                <div id="quote-form-status" class="quote-form-status" role="status" aria-live="polite"></div>
-              </div>
-            </div>
-          </form>
-        </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d28984.42487224644!2d-118.59094341911464!3d34.21267966335696!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xa1b098ce4aab9941!2sA1%20Transmission!5e0!3m2!1sen!2sus!4v1590011730728!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps location of A1 Transmission"></iframe>
+      </div>
+      <div class="container">
+        <p class="text-center mt-3 mb-0"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=A1+Transmission+20146+Saticoy+St+B1+Winnetka+CA+91306"><i class="fas fa-location-dot"></i> Get directions</a></p>
       </div>
     </section>
 
@@ -720,7 +716,7 @@
     <div class="container">
       <div class="footer-content">
         <div class="footer-logo">
-          <img src="img/logo.png" alt="A1 Transmission" width="498" height="50">
+          <img class="logo-img" src="img/logo.png" alt="A1 Transmission" width="269" height="27" loading="lazy" decoding="async">
         </div>
         <p class="footer-tagline">"The job done right with YOU in mind"</p>
         <div class="footer-links">
@@ -728,6 +724,8 @@
           <a href="/transmission-repair-winnetka">Transmission Repair</a>
           <a href="/cvt-transmission-replacement-winnetka">CVT Replacement</a>
           <a href="/nissan-cvt-transmission-replacement-winnetka">Nissan CVT</a>
+          <a href="/subaru-cvt-transmission-repair-winnetka">Subaru CVT</a>
+          <a href="/hyundai-kia-transmission-repair-winnetka">Hyundai &amp; Kia</a>
           <a href="/honda-acura-transmission-repair-winnetka">Honda &amp; Acura</a>
           <a href="/toyota-lexus-transmission-repair-winnetka">Toyota &amp; Lexus</a>
           <a href="/european-transmission-repair-winnetka">European</a>
@@ -739,15 +737,13 @@
           <a href="/faq-transmission-problems">FAQ</a>
           <a href="/getting-to-a1-transmission">Getting here</a>
           <a href="/free-transmission-diagnosis">Free diagnosis</a>
+          <a href="/es-transmission-repair-winnetka" hreflang="es">Español</a>
           <a href="/ko-transmission-repair-winnetka" hreflang="ko">한국어 안내</a>
         </div>
         <div class="footer-contact">
-          <span>
-            <a href="tel:+18188825135" aria-label="Call A1 Transmission at (818) 882-5135"><i class="fas fa-phone"></i></a>
-            <a href="sms:+18188825135" title="Send a text" aria-label="Text A1 Transmission at (818) 882-5135"><i class="fas fa-sms"></i></a>
-            (818) 882-5135
-          </span>
-          <span><i class="fas fa-envelope"></i> service@a1transmissionautos.com</span>
+          <span><a href="tel:+18188825135"><i class="fas fa-phone"></i> (818) 882-5135</a></span>
+          <span><a href="sms:+18188825135"><i class="fas fa-sms"></i> Text (818) 882-5135</a></span>
+          <span><a href="mailto:service@a1transmissionautos.com"><i class="fas fa-envelope"></i> service@a1transmissionautos.com</a></span>
         </div>
       </div>
       <div class="footer-bottom">
@@ -756,22 +752,30 @@
     </div>
   </footer>
 
-  <!-- Mobile Sticky Call Bar -->
   <div class="mobile-call-bar d-lg-none">
-    <a href="tel:+18188825135" class="mobile-call-link">
-      <i class="fas fa-phone"></i>
-      <span>Tap to Call: (818) 882-5135</span>
-    </a>
+    <a href="tel:+18188825135" class="mobile-call-btn"><i class="fas fa-phone"></i><span>Call</span></a>
+    <a href="sms:+18188825135" class="mobile-text-btn"><i class="fas fa-sms"></i><span>Text</span></a>
+    <a href="#quote-form" class="mobile-quote-btn"><i class="fas fa-check-circle"></i><span>Free Quote</span></a>
   </div>
-
-  <a href="#" class="back-to-top" aria-label="Back to top">
-    <i class="fas fa-chevron-up"></i>
-  </a>
+  <a href="#" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
 
   <!-- Bootstrap 5 JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
-  <!-- Main JS (vanilla, zero jQuery/WOW overhead) -->
+  <!-- Main JS -->
   <script src="js/main.js" defer></script>
-
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var pref = document.getElementById('qf-contact-pref');
+      var emailGroup = document.getElementById('qf-email-group');
+      var emailInput = document.getElementById('qf-email');
+      if (pref && emailGroup && emailInput) {
+        pref.addEventListener('change', function () {
+          var isEmail = pref.value === 'Email';
+          emailGroup.classList.toggle('d-none', !isEmail);
+          emailInput.required = isEmail;
+        });
+      }
+    });
+  </script>
 </body>
 </html>
